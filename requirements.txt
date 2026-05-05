@@ -1,10 +1,10 @@
-streamlit==1.25.0
+streamlit==1.54.0
 plotly==5.15.0
 networkx==3.1
 pandas==2.0.3
-pillow==9.5.0
-requests==2.31.0
-python-dotenv==1.0.0
+pillow==12.2.0
+requests==2.33.0
+python-dotenv==1.2.2
 linkedin_api==2.0.1
 pyvis==0.3.2
 matplotlib==3.7.1
